@@ -1,0 +1,31 @@
+@import 'leaflet/dist/leaflet.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream-50 text-espresso-900 dark:bg-espresso-950 dark:text-cream-100 transition-colors duration-200;
+  }
+}
+
+.card-warm {
+  @apply bg-white dark:bg-espresso-900/90 border border-cream-200 dark:border-espresso-700/60 rounded-2xl shadow-warm;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl font-semibold text-white bg-saffron-500 hover:bg-saffron-600 active:scale-[0.98] transition-all shadow-sm disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl font-semibold text-espresso-800 dark:text-cream-100 bg-cream-100 dark:bg-espresso-800 hover:bg-cream-200 dark:hover:bg-espresso-700 border border-cream-300 dark:border-espresso-700 transition-all;
+}
+
+.input-warm {
+  @apply w-full px-4 py-2.5 rounded-xl bg-cream-50 dark:bg-espresso-950 border border-cream-300 dark:border-espresso-700 text-espresso-900 dark:text-cream-100 placeholder-espresso-700/50 dark:placeholder-cream-300/40 focus:outline-none focus:ring-2 focus:ring-saffron-400 focus:border-transparent transition-all;
+}

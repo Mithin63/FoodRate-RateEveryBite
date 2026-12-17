@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build outputs
+dist/
+backend/dist/
+frontend/dist/
+
+# Environment variables (never commit secrets)
+.env
+backend/.env
+frontend/.env
+.env.local
+
+# Uploaded runtime files
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs & OS files
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+{
+  "name": "foodrate-rate-every-bite",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FoodRate – Rate Every Bite: Dish-level restaurant discovery and rating platform",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev": "npx concurrently -n API,WEB -c yellow,cyan \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed",
+    "test:backend": "npm --prefix backend test"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
